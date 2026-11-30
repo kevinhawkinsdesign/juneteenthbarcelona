@@ -17,7 +17,7 @@ Website for **Juneteenth Barcelona 2026** — a day of unity and celebration for
 | Event | `event.html` | `_data/pages/event.json` | Event details, program, venue gallery carousel |
 | Gallery | `gallery.html` | `_data/gallery.json` | Photo gallery |
 | Contact | `contact.html` | `_data/pages/contact.json` | Contact, volunteer & sponsor form |
-| Monthly Events | `monthly-events.html` | — | Recurring monthly meetup listing |
+| Quarterly Meetups | `monthly-events.html` | — | Juneteenth Quarterly Meetups listing |
 | Walking Tour Start | `walking-tour/index.html` | — | Tour intro — Estació de França & Langston Hughes |
 | Slave Trade | `walking-tour/spanish-slave-trade.html` | `_data/pages/spanish-slave-trade.json` | Stops 1–10 — Spanish Slave Trade history |
 | Pre-War Timeline | `walking-tour/countdown-to-civil-war.html` | `_data/pages/countdown-to-civil-war.json` | Timeline 1898–1936 leading to the Civil War |
@@ -36,7 +36,7 @@ juneteenthbarcelona/
 ├── event.html                             ← Event details & venue gallery
 ├── gallery.html                           ← Photo gallery
 ├── contact.html                           ← Contact / volunteer / sponsor
-├── monthly-events.html                    ← Monthly meetup series
+├── monthly-events.html                    ← Juneteenth Quarterly Meetups
 ├── shared.css                             ← Global styles
 ├── shared.js                              ← Global JS (scroll, language, content loader)
 ├── netlify.toml                           ← Netlify deployment config
@@ -46,7 +46,7 @@ juneteenthbarcelona/
 ├── _data/
 │   ├── event.json                         ← Event details (date, venue, schedule)
 │   ├── gallery.json                       ← Gallery photo list
-│   ├── monthly-events.json                ← Monthly events list
+│   ├── monthly-events.json                ← Quarterly meetups content
 │   ├── settings.json                      ← Site-wide settings (tagline, email, socials)
 │   └── pages/
 │       ├── home.json                      ← Homepage text content
