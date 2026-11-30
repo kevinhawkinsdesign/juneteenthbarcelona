@@ -46,7 +46,7 @@ collections:
           - label: "Next Event Promo"
             name: next_event_tag
             widget: string
-            hint: "Tag line, e.g. 'Next Meetup · Monthly Series'"
+            hint: "Tag line, e.g. 'Next Meetup · Quarterly Series'"
           - { label: "Next Event Title", name: next_event_title, widget: string }
           - { label: "Next Event Date Pill", name: next_event_date_pill, widget: string, hint: "e.g. March 19" }
           - { label: "Next Event Time", name: next_event_time, widget: string, hint: "e.g. 19:30 – 23:30" }
@@ -60,10 +60,6 @@ collections:
             widget: string
           - { label: "Intro Body", name: intro_body, widget: markdown, hint: "The two paragraphs about what Juneteenth is" }
           - { label: "Intro Quote", name: intro_quote, widget: text }
-          - { label: "Stat 1 Number", name: stat1_num, widget: string }
-          - { label: "Stat 1 Label", name: stat1_label, widget: string }
-          - { label: "Stat 2 Number", name: stat2_num, widget: string }
-          - { label: "Stat 2 Label", name: stat2_label, widget: string }
           - label: "Walking Tour Section"
             name: wt_tag
             widget: string
